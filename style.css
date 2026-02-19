@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    background:black;
+    color:red;
+    font-family:Arial;
+    overflow:hidden;
+}
+
+.center{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+button{
+    padding:15px 30px;
+    font-size:20px;
+    background:red;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+input{
+    padding:10px;
+    font-size:18px;
+    text-align:center;
+    margin-top:15px;
+}
+
+.flash{
+    animation: flash 0.3s infinite;
+}
+
+@keyframes flash{
+    0%{background:black;}
+    50%{background:#300;}
+    100%{background:black;}
+}
